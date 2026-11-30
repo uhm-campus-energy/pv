@@ -23,7 +23,7 @@ HOURS_PER_READING = {"15min": 0.25, "1hr": 1.0}
 # Meters whose monthly kWh comes from a monthly report rather than pv_power data
 MONTHLY_REPORT_METERS = {"burns_pv"}
 
-CAMPUS = 'Manoa'
+CAMPUS = 'UH_Manoa'  # matches table system.campuses (that has the list of campus names)
 KWH_DECIMALS = 2
 
 # Pass --no-refresh to re-run on the last downloaded extracts
