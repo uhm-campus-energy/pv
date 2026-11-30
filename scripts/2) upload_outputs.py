@@ -5,8 +5,7 @@ from pathlib import Path
 import shutil
 
 # archive_naming.py lives in scripts/move_old_archived_data/
-sys.path.insert(0, str(Path(__file__).resolve().parent / "move_old_archived_data"))
-from archive_naming import archive_destination, site_name
+from scripts.move_old_archived_data.archive_naming import archive_destination
 
 print(f"Running {Path(__file__).resolve()}")
 
